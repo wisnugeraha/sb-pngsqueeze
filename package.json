@@ -1,0 +1,7 @@
+{
+  "name": "sb-pngsqueeze",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lossless PNG re-encoder for make.fun png-squeeze-01: colour-form reduction, per-row brute-force filters, and an optimal-parsing (zopfli-style) deflate written from scratch."
+}
